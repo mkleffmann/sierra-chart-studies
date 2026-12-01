@@ -34,10 +34,10 @@ SCSFExport scsf_MKLVisibilityController(SCStudyInterfaceRef sc)
         Input_TargetStudy.SetStudyID(1);
 
         Input_StartTime.Name = "Start Time";
-        Input_StartTime.SetTime(HMS_TIME(9, 30, 0));
+        Input_StartTime.SetTime(SCDateTime::HMSToTime(9, 30, 0));
 
         Input_EndTime.Name = "End Time";
-        Input_EndTime.SetTime(HMS_TIME(15, 59, 59));
+        Input_EndTime.SetTime(SCDateTime::HMSToTime(15, 59, 59));
 
         Input_VisibleDuringWindow.Name =
             "Target Study Visible During Time Window";
